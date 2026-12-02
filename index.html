@@ -1,0 +1,15 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Unofficial network mirror: hashicorp/kubernetes (fork builds)</title>
+<h1>Unofficial network mirror for hashicorp/kubernetes</h1>
+<p>Version 3.6.0-fork.1 = upstream v3.6.0 + hashicorp/terraform-provider-kubernetes#3068. Unsigned stopgap. Zips are in this repo's <a href="https://github.com/schnell3526/terraform-provider-kubernetes/releases">Releases</a>.</p>
+<p>This URL is a Terraform network mirror, not a page meant for browsers. Index: <a href="registry.terraform.io/hashicorp/kubernetes/index.json">index.json</a></p>
+<pre>provider_installation {
+  network_mirror {
+    url     = "https://schnell3526.github.io/terraform-provider-kubernetes/"
+    include = ["registry.terraform.io/hashicorp/kubernetes"]
+  }
+  direct {
+    exclude = ["registry.terraform.io/hashicorp/kubernetes"]
+  }
+}</pre>
