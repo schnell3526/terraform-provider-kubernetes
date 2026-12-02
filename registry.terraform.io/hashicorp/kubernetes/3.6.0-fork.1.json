@@ -1,0 +1,28 @@
+{
+  "archives": {
+    "darwin_amd64": {
+      "url": "https://github.com/schnell3526/terraform-provider-kubernetes/releases/download/v3.6.0-fork.1/terraform-provider-kubernetes_3.6.0-fork.1_darwin_amd64.zip",
+      "hashes": [
+        "zh:cbde311233b212fb76f00ecff13d5558deeee5ae7f1801fefffc6bd8a2fe4178"
+      ]
+    },
+    "darwin_arm64": {
+      "url": "https://github.com/schnell3526/terraform-provider-kubernetes/releases/download/v3.6.0-fork.1/terraform-provider-kubernetes_3.6.0-fork.1_darwin_arm64.zip",
+      "hashes": [
+        "zh:87625f0be5cbfc76814ec405d012249b713884795f76bd2f3d8bd853d7606da7"
+      ]
+    },
+    "linux_amd64": {
+      "url": "https://github.com/schnell3526/terraform-provider-kubernetes/releases/download/v3.6.0-fork.1/terraform-provider-kubernetes_3.6.0-fork.1_linux_amd64.zip",
+      "hashes": [
+        "zh:433bdf1cb9d3ad131217b4815d7f08dc9f24917e736e11d3cd638fb9c4d528ad"
+      ]
+    },
+    "linux_arm64": {
+      "url": "https://github.com/schnell3526/terraform-provider-kubernetes/releases/download/v3.6.0-fork.1/terraform-provider-kubernetes_3.6.0-fork.1_linux_arm64.zip",
+      "hashes": [
+        "zh:caac1adf3ae47ffeebd088a043115311d1644b52caa9d5b760d13327b24af94e"
+      ]
+    }
+  }
+}
