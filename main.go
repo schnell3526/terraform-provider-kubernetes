@@ -22,7 +22,7 @@ import (
 const (
 	providerName = "registry.terraform.io/hashicorp/kubernetes"
 
-	Version = "dev"
+	Version = "3.6.0-fork.1"
 )
 
 // Generate docs for website
